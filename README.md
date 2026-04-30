@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mugo-portfolio.netlify.app">🌐 Portfolio</a> •
+  <a href="https://portfolio-ruby-nine-821zd3f61x.vercel.app/">🌐 Portfolio</a> •
   <a href="https://github.com/itotiamugo56-hub/wallace-portfolio/blob/main/cv.html">📄 CV</a> •
   <a href="https://wallace-observability-demo.onrender.com/health">⚡ Live API</a> •
   <a href="https://github.com/itotiamugo56-hub/educational-analytics-platform">📊 Analytics Platform</a> •
